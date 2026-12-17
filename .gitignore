@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.wav
+memory.json
+*.corrupt
+*.log
+.env
